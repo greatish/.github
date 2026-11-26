@@ -46,18 +46,18 @@ Great software is made by great people. Meet the developers behind Greatish.
     </td>
     <td align="center" width="25%" valign="top" style="border: none;">
       <br>
-      <a href="https://github.com/milkycools">
+      <a href="https://github.com/yeyyum">
         <img src="https://avatars.githubusercontent.com/u/290384954?v=4" width="130" style="border-radius: 50%;" alt="walley"/>
       </a>
       <br><br>
-      <h2><b>walley</b></h2>
-      <a href="https://github.com/milkycools">
+      <h2><b>yey</b></h2>
+      <a href="https://github.com/yeyyum">
         <img src="https://img.shields.io/badge/DEVELOPER-FFFFFF?style=for-the-badge&logo=github&logoColor=black" alt="Developer"/>
       </a>
       <br><br>
       Developer
       <br>
-      <sub>aka: milkycools</sub>
+      <sub>aka: walley</sub>
       <br><br>
     </td>
     <td align="center" width="25%" valign="top" style="border: none;">
